@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicias del Ayer</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-cake-candles"></i>
+            <div>
+                <h2>Delicias del Ayer</h2>
+                <span>Tradición en cada sabor</span>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#historia">Historia</a>
+            <a href="#productos">Productos</a>
+            <a href="#galeria">Galería</a>
+            <a href="#testimonios">Opiniones</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+
+        <div class="hero-contenido">
+
+            <h1>Sabores que despiertan recuerdos</h1>
+
+            <p>
+                Cada torta, pastel y postre está elaborado con amor,
+                tradición y recetas inspiradas en los mejores momentos
+                de la vida.
+            </p>
+
+            <div id="estado" class="estado"></div>
+
+            <a href="#productos" class="btn">
+                Ver Catálogo
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- HISTORIA -->
+    <section id="historia" class="historia">
+
+        <div class="titulo">
+            <h2>Nuestra Historia</h2>
+        </div>
+
+        <p>
+            Delicias del Ayer nació con el propósito de revivir los sabores
+            que acompañaron nuestra infancia. Cada preparación conserva el
+            toque artesanal de la repostería tradicional, transmitiendo
+            emociones, recuerdos y momentos especiales en familia.
+        </p>
+
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos">
+
+        <div class="titulo">
+            <h2>Nuestros Productos</h2>
+        </div>
+
+        <div id="contenedor-productos" class="productos">
+
+        </div>
+
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria">
+
+        <div class="titulo">
+            <h2>Trabajos Destacados</h2>
+        </div>
+
+        <div class="slider">
+
+            <button id="anterior">
+                ❮
+            </button>
+
+            <img id="imagen-slider" src="" alt="Pastelería">
+
+            <button id="siguiente">
+                ❯
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios">
+
+        <div class="titulo">
+            <h2>Opiniones de Nuestros Clientes</h2>
+        </div>
+
+        <form id="formulario">
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Tu nombre"
+                required>
+
+            <textarea
+                id="opinion"
+                placeholder="Comparte tu experiencia"
+                required></textarea>
+
+            <button type="submit">
+                Publicar Opinión
+            </button>
+
+        </form>
+
+        <div id="lista-testimonios">
+
+        </div>
+
+    </section>
+
+    <!-- REDES -->
+    <section class="redes">
+
+        <h2>Síguenos</h2>
+
+        <div class="redes-iconos">
+
+            <div>
+                <i class="fab fa-facebook-f"></i>
+                <span>Facebook</span>
+            </div>
+
+            <div>
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+            </div>
+
+            <div>
+                <i class="fab fa-whatsapp"></i>
+                <span>WhatsApp</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Delicias del Ayer</h3>
+
+        <p>
+            Bucaramanga, Santander
+        </p>
+
+        <small>
+            © 2025 Todos los derechos reservados
+        </small>
+
+    </footer>
+
+    <script src="productos.js"></script>
+
+</body>
+
+</html>
