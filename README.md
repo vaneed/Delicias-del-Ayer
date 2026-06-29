@@ -1,8 +1,3 @@
-# DEVELOPERS: 
-- Vanessa Diaz
-  Github: vaneed
-- Tomas Zorro
-  Github: tomasfox754-lgtm
 
 # PROMPT:
 
